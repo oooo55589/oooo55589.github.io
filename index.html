@@ -2,34 +2,46 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mi pueblo: proyectos y herramientas de oooo55589</title>
 <meta name="description" content="Programas para Windows, vídeos cortos y las herramientas de inteligencia artificial con las que los hago. De cada cosa te digo si la recomiendo, a quién y qué pega tiene.">
-<meta name="theme-color" content="#7ccbff">
+<meta name="theme-color" content="#7ccbff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16204a" media="(prefers-color-scheme: dark)">
+<script src="/web.js?v=510ae254" defer></script>
 <link rel="icon" href="/icono.svg" type="image/svg+xml">
 <link rel="preload" href="/rubik.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/estilo.css">
+<link rel="stylesheet" href="/estilo.css?v=4cd22545">
+<link rel="stylesheet" href="/animacion.css?v=1724681a" id="animacion" media="(prefers-reduced-motion: no-preference)">
+<script src="/tema.js?v=37c74a0e"></script>
 </head>
 <body>
 <a class="saltar" href="#proyectos">Saltar al contenido</a>
 <header>
 <div class="ancho">
-<nav aria-label="Secciones"><a href="#proyectos">Proyectos</a><a href="#herramientas">Herramientas</a></nav>
+<nav aria-label="Secciones"><a href="#proyectos">Proyectos</a><a href="#herramientas">Herramientas</a>
+<button type="button" id="luz" class="luz" hidden><svg viewBox="0 0 22 22" aria-hidden="true" focusable="false"><path class="i-luna" d="M13 2a9 9 0 1 0 7 13A8 8 0 0 1 13 2z"/><path class="i-sol" d="M11 7a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM11 1v3M11 18v3M1 11h3M18 11h3M4 4l2 2M16 16l2 2M4 18l2-2M16 6l2-2"/></svg><span>Hacer de noche</span></button>
+</nav>
 <h1>Esto es un pueblo. Cada casa es algo que he hecho.</h1>
 <p class="intro">Programas para Windows, vídeos cortos y las herramientas de inteligencia artificial con las que los hago. De cada cosa te digo si la recomiendo, a quién y qué pega tiene.</p>
+<div class="normas">
+<button type="button" id="norma" hidden>Probar una norma del pueblo</button>
+<button type="button" id="mover" hidden>Activar animaciones</button>
+<p class="aviso" role="status"></p>
+</div>
 </div>
 <nav class="calle" aria-label="Proyectos">
+<div class="astros" aria-hidden="true"><i class="sol"></i><i class="luna"></i><i class="estrella"></i><i class="estrella"></i><i class="estrella"></i><i class="estrella"></i><i class="estrella"></i><i class="estrella"></i><i class="estrella"></i></div>
 <ul>
-<li><a href="#casa-1"><span class="solar"><svg class="casa color-0" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M22 78h96v92H22z"/><path class="tejado" d="M70 22 134 82H6z"/><path class="puerta" d="M58 122h24v48H58z"/><path class="cristal" d="M31 94h20v20H31zM89 94h20v20H89z"/></svg></span><span class="nombre">En este pueblo</span></a></li>
-<li><a href="#casa-2"><span class="solar"><svg class="casa color-1" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M30 56h80v114H30z"/><path class="tejado" d="M70 4 124 60H16z"/><path class="puerta" d="M42 126h24v44H42z"/><path class="cristal" d="M42 72h20v22H42zM78 72h20v22H78zM78 126h20v20H78z"/></svg></span><span class="nombre">42 trucos de PC</span></a></li>
-<li><a href="#casa-3"><span class="solar"><svg class="casa color-2" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M14 92h112v78H14z"/><path class="tejado" d="M34 48h72l28 48H6z"/><path class="puerta" d="M84 124h26v46H84z"/><path class="cristal" d="M28 112h42v24H28z"/></svg></span><span class="nombre">Libera RAM</span></a></li>
-<li><a href="#casa-4"><span class="solar"><svg class="casa color-3" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M22 78h96v92H22z"/><path class="tejado" d="M70 22 134 82H6z"/><path class="puerta" d="M58 122h24v48H58z"/><path class="cristal" d="M31 94h20v20H31zM89 94h20v20H89z"/></svg></span><span class="nombre">AfinaPC</span></a></li>
-<li><a href="#casa-5"><span class="solar"><svg class="casa color-0" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M30 56h80v114H30z"/><path class="tejado" d="M70 4 124 60H16z"/><path class="puerta" d="M42 126h24v44H42z"/><path class="cristal" d="M42 72h20v22H42zM78 72h20v22H78zM78 126h20v20H78z"/></svg></span><span class="nombre">AfinaPC 2</span></a></li>
-<li><a href="#casa-6"><span class="solar"><svg class="casa color-1" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M14 92h112v78H14z"/><path class="tejado" d="M34 48h72l28 48H6z"/><path class="puerta" d="M84 124h26v46H84z"/><path class="cristal" d="M28 112h42v24H28z"/></svg></span><span class="nombre">Navegador</span></a></li>
-<li><a href="#casa-7"><span class="solar"><svg class="casa color-2" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M22 78h96v92H22z"/><path class="tejado" d="M70 22 134 82H6z"/><path class="puerta" d="M58 122h24v48H58z"/><path class="cristal" d="M31 94h20v20H31zM89 94h20v20H89z"/></svg></span><span class="nombre">Guía de 40 mods</span></a></li>
-<li><a href="#casa-8"><span class="solar"><svg class="casa color-3" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M30 56h80v114H30z"/><path class="tejado" d="M70 4 124 60H16z"/><path class="puerta" d="M42 126h24v44H42z"/><path class="cristal" d="M42 72h20v22H42zM78 72h20v22H78zM78 126h20v20H78z"/></svg></span><span class="nombre">Esta web</span></a></li>
+<li><a href="#casa-1"><span class="solar"><svg class="casa color-0" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M22 78h96v92H22z"/><path class="tejado" d="M70 22 134 82H6z"/><rect class="hueco" x="58" y="122" width="24" height="48"/><g class="vecino"><rect class="ropa" x="62" y="150" width="16" height="20"/><rect class="piel" x="61" y="132" width="18" height="18"/><rect class="pelo" x="61" y="130" width="18" height="6"/><rect class="ojo" x="65" y="140" width="3" height="4"/><rect class="ojo" x="72" y="140" width="3" height="4"/></g><rect class="puerta" x="58" y="122" width="24" height="48"/><path class="cristal" d="M31 94h20v20H31zM89 94h20v20H89z"/></svg></span><span class="nombre">En este pueblo</span></a></li>
+<li><a href="#casa-2"><span class="solar"><svg class="casa color-1" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M30 56h80v114H30z"/><path class="tejado" d="M70 4 124 60H16z"/><rect class="hueco" x="42" y="126" width="24" height="44"/><g class="vecino"><rect class="ropa" x="46" y="154" width="16" height="16"/><rect class="piel" x="45" y="136" width="18" height="18"/><rect class="pelo" x="45" y="134" width="18" height="6"/><rect class="ojo" x="49" y="144" width="3" height="4"/><rect class="ojo" x="56" y="144" width="3" height="4"/></g><rect class="puerta" x="42" y="126" width="24" height="44"/><path class="cristal" d="M42 72h20v22H42zM78 72h20v22H78zM78 126h20v20H78z"/></svg></span><span class="nombre">42 trucos de PC</span></a></li>
+<li><a href="#casa-3"><span class="solar"><svg class="casa color-2" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M14 92h112v78H14z"/><path class="tejado" d="M34 48h72l28 48H6z"/><rect class="hueco" x="84" y="124" width="26" height="46"/><g class="vecino"><rect class="ropa" x="89" y="152" width="16" height="18"/><rect class="piel" x="88" y="134" width="18" height="18"/><rect class="pelo" x="88" y="132" width="18" height="6"/><rect class="ojo" x="92" y="142" width="3" height="4"/><rect class="ojo" x="99" y="142" width="3" height="4"/></g><rect class="puerta" x="84" y="124" width="26" height="46"/><path class="cristal" d="M28 112h42v24H28z"/></svg></span><span class="nombre">Libera RAM</span></a></li>
+<li><a href="#casa-4"><span class="solar"><svg class="casa color-3" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M22 78h96v92H22z"/><path class="tejado" d="M70 22 134 82H6z"/><rect class="hueco" x="58" y="122" width="24" height="48"/><g class="vecino"><rect class="ropa" x="62" y="150" width="16" height="20"/><rect class="piel" x="61" y="132" width="18" height="18"/><rect class="pelo" x="61" y="130" width="18" height="6"/><rect class="ojo" x="65" y="140" width="3" height="4"/><rect class="ojo" x="72" y="140" width="3" height="4"/></g><rect class="puerta" x="58" y="122" width="24" height="48"/><path class="cristal" d="M31 94h20v20H31zM89 94h20v20H89z"/></svg></span><span class="nombre">AfinaPC</span></a></li>
+<li><a href="#casa-5"><span class="solar"><svg class="casa color-0" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M30 56h80v114H30z"/><path class="tejado" d="M70 4 124 60H16z"/><rect class="hueco" x="42" y="126" width="24" height="44"/><g class="vecino"><rect class="ropa" x="46" y="154" width="16" height="16"/><rect class="piel" x="45" y="136" width="18" height="18"/><rect class="pelo" x="45" y="134" width="18" height="6"/><rect class="ojo" x="49" y="144" width="3" height="4"/><rect class="ojo" x="56" y="144" width="3" height="4"/></g><rect class="puerta" x="42" y="126" width="24" height="44"/><path class="cristal" d="M42 72h20v22H42zM78 72h20v22H78zM78 126h20v20H78z"/></svg></span><span class="nombre">AfinaPC 2</span></a></li>
+<li><a href="#casa-6"><span class="solar"><svg class="casa color-1" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M14 92h112v78H14z"/><path class="tejado" d="M34 48h72l28 48H6z"/><rect class="hueco" x="84" y="124" width="26" height="46"/><g class="vecino"><rect class="ropa" x="89" y="152" width="16" height="18"/><rect class="piel" x="88" y="134" width="18" height="18"/><rect class="pelo" x="88" y="132" width="18" height="6"/><rect class="ojo" x="92" y="142" width="3" height="4"/><rect class="ojo" x="99" y="142" width="3" height="4"/></g><rect class="puerta" x="84" y="124" width="26" height="46"/><path class="cristal" d="M28 112h42v24H28z"/></svg></span><span class="nombre">Navegador</span></a></li>
+<li><a href="#casa-7"><span class="solar"><svg class="casa color-2" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M22 78h96v92H22z"/><path class="tejado" d="M70 22 134 82H6z"/><rect class="hueco" x="58" y="122" width="24" height="48"/><g class="vecino"><rect class="ropa" x="62" y="150" width="16" height="20"/><rect class="piel" x="61" y="132" width="18" height="18"/><rect class="pelo" x="61" y="130" width="18" height="6"/><rect class="ojo" x="65" y="140" width="3" height="4"/><rect class="ojo" x="72" y="140" width="3" height="4"/></g><rect class="puerta" x="58" y="122" width="24" height="48"/><path class="cristal" d="M31 94h20v20H31zM89 94h20v20H89z"/></svg></span><span class="nombre">Guía de 40 mods</span></a></li>
+<li><a href="#casa-8"><span class="solar"><svg class="casa color-3" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M30 56h80v114H30z"/><path class="tejado" d="M70 4 124 60H16z"/><rect class="hueco" x="42" y="126" width="24" height="44"/><g class="vecino"><rect class="ropa" x="46" y="154" width="16" height="16"/><rect class="piel" x="45" y="136" width="18" height="18"/><rect class="pelo" x="45" y="134" width="18" height="6"/><rect class="ojo" x="49" y="144" width="3" height="4"/><rect class="ojo" x="56" y="144" width="3" height="4"/></g><rect class="puerta" x="42" y="126" width="24" height="44"/><path class="cristal" d="M42 72h20v22H42zM78 72h20v22H78zM78 126h20v20H78z"/></svg></span><span class="nombre">Esta web</span></a></li>
 </ul>
 </nav>
 </header>
@@ -97,7 +109,7 @@
 </div>
 </article>
 <article class="proyecto" id="casa-5">
-<div class="foto parcela"><svg class="casa color-0" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M30 56h80v114H30z"/><path class="tejado" d="M70 4 124 60H16z"/><path class="puerta" d="M42 126h24v44H42z"/><path class="cristal" d="M42 72h20v22H42zM78 72h20v22H78zM78 126h20v20H78z"/></svg></div>
+<div class="foto parcela"><svg class="casa color-0" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M30 56h80v114H30z"/><path class="tejado" d="M70 4 124 60H16z"/><rect class="hueco" x="42" y="126" width="24" height="44"/><g class="vecino"><rect class="ropa" x="46" y="154" width="16" height="16"/><rect class="piel" x="45" y="136" width="18" height="18"/><rect class="pelo" x="45" y="134" width="18" height="6"/><rect class="ojo" x="49" y="144" width="3" height="4"/><rect class="ojo" x="56" y="144" width="3" height="4"/></g><rect class="puerta" x="42" y="126" width="24" height="44"/><path class="cristal" d="M42 72h20v22H42zM78 72h20v22H78zM78 126h20v20H78z"/></svg></div>
 <div class="texto">
 <h3>AfinaPC 2</h3>
 <p class="lema">La versión con cuatro velocidades</p>
@@ -112,7 +124,7 @@
 </div>
 </article>
 <article class="proyecto" id="casa-6">
-<div class="foto parcela"><svg class="casa color-1" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M14 92h112v78H14z"/><path class="tejado" d="M34 48h72l28 48H6z"/><path class="puerta" d="M84 124h26v46H84z"/><path class="cristal" d="M28 112h42v24H28z"/></svg></div>
+<div class="foto parcela"><svg class="casa color-1" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M14 92h112v78H14z"/><path class="tejado" d="M34 48h72l28 48H6z"/><rect class="hueco" x="84" y="124" width="26" height="46"/><g class="vecino"><rect class="ropa" x="89" y="152" width="16" height="18"/><rect class="piel" x="88" y="134" width="18" height="18"/><rect class="pelo" x="88" y="132" width="18" height="6"/><rect class="ojo" x="92" y="142" width="3" height="4"/><rect class="ojo" x="99" y="142" width="3" height="4"/></g><rect class="puerta" x="84" y="124" width="26" height="46"/><path class="cristal" d="M28 112h42v24H28z"/></svg></div>
 <div class="texto">
 <h3>Navegador</h3>
 <p class="lema">Un navegador pequeño, sin adornos</p>
@@ -127,7 +139,7 @@
 </div>
 </article>
 <article class="proyecto" id="casa-7">
-<div class="foto parcela"><svg class="casa color-2" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M22 78h96v92H22z"/><path class="tejado" d="M70 22 134 82H6z"/><path class="puerta" d="M58 122h24v48H58z"/><path class="cristal" d="M31 94h20v20H31zM89 94h20v20H89z"/></svg></div>
+<div class="foto parcela"><svg class="casa color-2" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M22 78h96v92H22z"/><path class="tejado" d="M70 22 134 82H6z"/><rect class="hueco" x="58" y="122" width="24" height="48"/><g class="vecino"><rect class="ropa" x="62" y="150" width="16" height="20"/><rect class="piel" x="61" y="132" width="18" height="18"/><rect class="pelo" x="61" y="130" width="18" height="6"/><rect class="ojo" x="65" y="140" width="3" height="4"/><rect class="ojo" x="72" y="140" width="3" height="4"/></g><rect class="puerta" x="58" y="122" width="24" height="48"/><path class="cristal" d="M31 94h20v20H31zM89 94h20v20H89z"/></svg></div>
 <div class="texto">
 <h3>Guía de 40 mods</h3>
 <p class="lema">Qué añadir a Claude y qué no</p>
@@ -142,12 +154,12 @@
 </div>
 </article>
 <article class="proyecto" id="casa-8">
-<div class="foto parcela"><svg class="casa color-3" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M30 56h80v114H30z"/><path class="tejado" d="M70 4 124 60H16z"/><path class="puerta" d="M42 126h24v44H42z"/><path class="cristal" d="M42 72h20v22H42zM78 72h20v22H78zM78 126h20v20H78z"/></svg></div>
+<div class="foto parcela"><svg class="casa color-3" viewBox="0 0 140 170" aria-hidden="true" focusable="false"><path class="muro" d="M30 56h80v114H30z"/><path class="tejado" d="M70 4 124 60H16z"/><rect class="hueco" x="42" y="126" width="24" height="44"/><g class="vecino"><rect class="ropa" x="46" y="154" width="16" height="16"/><rect class="piel" x="45" y="136" width="18" height="18"/><rect class="pelo" x="45" y="134" width="18" height="6"/><rect class="ojo" x="49" y="144" width="3" height="4"/><rect class="ojo" x="56" y="144" width="3" height="4"/></g><rect class="puerta" x="42" y="126" width="24" height="44"/><path class="cristal" d="M42 72h20v22H42zM78 72h20v22H78zM78 126h20v20H78z"/></svg></div>
 <div class="texto">
 <h3>Esta web</h3>
 <p class="lema">La casa donde estás</p>
 <p class="cartel si"><svg viewBox="0 0 22 22" aria-hidden="true" focusable="false"><path d="M4 11l5 5L18 5"/></svg>Lo recomiendo</p>
-<p>Una página estática: solo texto, imágenes y estilos. No usa cookies, no te sigue y no ejecuta ningún programa en tu navegador.</p>
+<p>Una página estática, con un poco de código propio para el modo noche, los filtros y las bromas del pueblo. No usa cookies, no te sigue y no carga nada de otras webs.</p>
 <dl>
 <div><dt>Por qué</dt><dd>Si no hay panel, usuarios ni base de datos en internet, no hay nada de eso que atacar. Yo la edito desde mi ordenador.</dd></div>
 <div><dt>Para quién</dt><dd>Quien quiera enseñar lo que hace sin pagar un servidor.</dd></div>
@@ -168,11 +180,20 @@
 <input type="radio" name="filtro" id="ver-depende"><label for="ver-depende">Según para qué <span>17</span></label>
 <input type="radio" name="filtro" id="ver-no"><label for="ver-no">Puedes pasar sin él <span>5</span></label>
 </fieldset>
+<div class="buscador" hidden>
+<p><label for="buscar">Buscar</label><input type="search" id="buscar" autocomplete="off"></p>
+<p><label for="tipo">Tipo</label><select id="tipo" autocomplete="off"><option value="">Todos</option><option value="Plugin">Plugins</option><option value="Skill">Skills</option><option value="Conector">Conectores</option><option value="Agente">Agentes</option><option value="Programa">Programas</option></select></p>
+<p id="recuento" role="status"></p>
+</div>
+<div class="nada" hidden>
+<p>No hay ninguna herramienta que cumpla a la vez lo que buscas y los filtros.</p>
+<button type="button" id="quitar">Quitar filtros</button>
+</div>
 <section class="grupo" aria-labelledby="g-plugin">
 <h3 id="g-plugin">Plugins</h3>
 <p>Paquetes que añaden funciones a Claude Code.</p>
 <ul>
-<li class="mod si">
+<li class="mod si" data-tipo="Plugin">
 <div class="ficha">
 <h4><a href="https://github.com/DietrichGebert/ponytail" rel="noopener noreferrer">Ponytail</a></h4>
 <p class="autor">DietrichGebert</p>
@@ -184,7 +205,7 @@
 <div><dt>La pega</dt><dd>Si quieres un proyecto grande con todo previsto, te sabrá a poco y tendrás que pedirlo.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Plugin">
 <div class="ficha">
 <h4><a href="https://github.com/akramsystems/caveman" rel="noopener noreferrer">Caveman</a></h4>
 <p class="autor">akramsystems</p>
@@ -196,7 +217,7 @@
 <div><dt>La pega</dt><dd>Para explicaciones delicadas se queda corto. Yo lo dejo solo para el chat, nunca para documentos.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Plugin">
 <div class="ficha">
 <h4><a href="https://github.com/petrovicistefan/claude-code-plugins" rel="noopener noreferrer">Headroom</a></h4>
 <p class="autor">petrovicistefan</p>
@@ -208,7 +229,7 @@
 <div><dt>La pega</dt><dd>Con archivos normales no se nota.</dd></div>
 </dl></div>
 </li>
-<li class="mod si">
+<li class="mod si" data-tipo="Plugin">
 <div class="ficha">
 <h4><a href="https://github.com/anthropics/claude-plugins-official" rel="noopener noreferrer">Frontend Design</a></h4>
 <p class="autor">Anthropic</p>
@@ -220,7 +241,7 @@
 <div><dt>La pega</dt><dd>Son consejos, no una plantilla: hay que mirar el resultado y corregir.</dd></div>
 </dl></div>
 </li>
-<li class="mod si">
+<li class="mod si" data-tipo="Plugin">
 <div class="ficha">
 <h4><a href="https://github.com/heygen-com/hyperframes" rel="noopener noreferrer">HyperFrames</a></h4>
 <p class="autor">HeyGen</p>
@@ -232,7 +253,7 @@
 <div><dt>La pega</dt><dd>Hay que aprenderlo y generar los vídeos ocupa el ordenador un buen rato.</dd></div>
 </dl></div>
 </li>
-<li class="mod si">
+<li class="mod si" data-tipo="Plugin">
 <div class="ficha">
 <h4><a href="https://github.com/cth9191/animate" rel="noopener noreferrer">Animate</a></h4>
 <p class="autor">cth9191</p>
@@ -244,7 +265,7 @@
 <div><dt>La pega</dt><dd>Se pisa con HyperFrames. Para una serie larga prefiero el otro.</dd></div>
 </dl></div>
 </li>
-<li class="mod si">
+<li class="mod si" data-tipo="Plugin">
 <div class="ficha">
 <h4><a href="https://github.com/bradautomates/claude-video" rel="noopener noreferrer">Watch</a></h4>
 <p class="autor">bradautomates</p>
@@ -256,7 +277,7 @@
 <div><dt>La pega</dt><dd>Ve imágenes sueltas, así que puede perderse algo rápido. Si activas Gemini, el vídeo va a Google.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Plugin">
 <div class="ficha">
 <h4><a href="https://github.com/openai/codex-plugin-cc" rel="noopener noreferrer">Codex</a></h4>
 <p class="autor">OpenAI</p>
@@ -268,7 +289,7 @@
 <div><dt>La pega</dt><dd>Lo que revisa se envía a OpenAI y gasta el límite de tu cuenta. Nunca le des claves ni archivos personales.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Plugin">
 <div class="ficha">
 <h4><a href="https://github.com/marmottajr/habblaud" rel="noopener noreferrer">Habblaud</a></h4>
 <p class="autor">marmottajr</p>
@@ -280,7 +301,7 @@
 <div><dt>La pega</dt><dd>Con un solo chat es un adorno. Hay que dejar un programa abierto.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Plugin">
 <div class="ficha">
 <h4><a href="https://github.com/marmottajr/habblaud" rel="noopener noreferrer">Habblaud: permisos</a></h4>
 <p class="autor">marmottajr</p>
@@ -292,7 +313,7 @@
 <div><dt>La pega</dt><dd>Es fácil aceptar sin leer. Un permiso merece los mismos segundos aquí que en el chat.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Plugin">
 <div class="ficha">
 <h4><a href="https://github.com/marmottajr/habblaud" rel="noopener noreferrer">Habblaud: mensajes</a></h4>
 <p class="autor">marmottajr</p>
@@ -310,7 +331,7 @@
 <h3 id="g-skill">Skills</h3>
 <p>Instrucciones que enseñan a Claude a hacer bien una tarea concreta.</p>
 <ul>
-<li class="mod si">
+<li class="mod si" data-tipo="Skill">
 <div class="ficha">
 <h4>FFmpeg Skill</h4>
 
@@ -322,7 +343,7 @@
 <div><dt>La pega</dt><dd>Para un montaje con mucho gusto sigue haciendo falta un editor y tu ojo.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener noreferrer">Agent Reach</a></h4>
 <p class="autor">Panniantong</p>
@@ -334,7 +355,7 @@
 <div><dt>La pega</dt><dd>Algunas redes piden sesión iniciada y pueden bloquear la lectura. Mucha documentación está en chino.</dd></div>
 </dl></div>
 </li>
-<li class="mod si">
+<li class="mod si" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/social-media-skills/skills" rel="noopener noreferrer">Hook Writer</a></h4>
 <p class="autor">social-media-skills</p>
@@ -346,7 +367,7 @@
 <div><dt>La pega</dt><dd>Tiende a exagerar. Quita lo que tu vídeo no cumpla.</dd></div>
 </dl></div>
 </li>
-<li class="mod si">
+<li class="mod si" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/social-media-skills/skills" rel="noopener noreferrer">Short-form Video Script</a></h4>
 <p class="autor">social-media-skills</p>
@@ -358,7 +379,7 @@
 <div><dt>La pega</dt><dd>Si sigues la receta siempre, tus vídeos se parecerán a los de los demás.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/social-media-skills/skills" rel="noopener noreferrer">TikTok Script</a></h4>
 <p class="autor">social-media-skills</p>
@@ -370,7 +391,7 @@
 <div><dt>La pega</dt><dd>Repite mucho de la skill general de guiones.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/social-media-skills/skills" rel="noopener noreferrer">Reels Script</a></h4>
 <p class="autor">social-media-skills</p>
@@ -382,7 +403,7 @@
 <div><dt>La pega</dt><dd>Repite mucho de la skill general de guiones.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/social-media-skills/skills" rel="noopener noreferrer">YouTube Shorts</a></h4>
 <p class="autor">social-media-skills</p>
@@ -394,7 +415,7 @@
 <div><dt>La pega</dt><dd>Sin datos reales de tu canal, solo puede suponer.</dd></div>
 </dl></div>
 </li>
-<li class="mod si">
+<li class="mod si" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/social-media-skills/skills" rel="noopener noreferrer">Caption Writer</a></h4>
 <p class="autor">social-media-skills</p>
@@ -406,7 +427,7 @@
 <div><dt>La pega</dt><dd>Léelo en voz alta antes de usarlo: a veces suena a anuncio.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/social-media-skills/skills" rel="noopener noreferrer">Hashtag Strategy</a></h4>
 <p class="autor">social-media-skills</p>
@@ -418,7 +439,7 @@
 <div><dt>La pega</dt><dd>Aporta poco si el vídeo no engancha.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/social-media-skills/skills" rel="noopener noreferrer">Content Calendar</a></h4>
 <p class="autor">social-media-skills</p>
@@ -430,7 +451,7 @@
 <div><dt>La pega</dt><dd>Si aún no tienes contenido, planificar es una forma de no hacerlo.</dd></div>
 </dl></div>
 </li>
-<li class="mod si">
+<li class="mod si" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/social-media-skills/skills" rel="noopener noreferrer">Brand Profile</a></h4>
 <p class="autor">social-media-skills</p>
@@ -442,7 +463,7 @@
 <div><dt>La pega</dt><dd>Lleva un rato contestar bien a sus preguntas.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/social-media-skills/skills" rel="noopener noreferrer">Voice Builder</a></h4>
 <p class="autor">social-media-skills</p>
@@ -454,7 +475,7 @@
 <div><dt>La pega</dt><dd>Con pocos ejemplos no sirve. No metas mensajes privados.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/social-media-skills/skills" rel="noopener noreferrer">Thumbnail Design</a></h4>
 <p class="autor">social-media-skills</p>
@@ -466,7 +487,7 @@
 <div><dt>La pega</dt><dd>Te da el plan; la imagen hay que hacerla aparte.</dd></div>
 </dl></div>
 </li>
-<li class="mod no">
+<li class="mod no" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/social-media-skills/skills" rel="noopener noreferrer">TikTok Growth</a></h4>
 <p class="autor">social-media-skills</p>
@@ -478,7 +499,7 @@
 <div><dt>La pega</dt><dd>No puede prometer que vayas a crecer.</dd></div>
 </dl></div>
 </li>
-<li class="mod no">
+<li class="mod no" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/social-media-skills/skills" rel="noopener noreferrer">Instagram Growth</a></h4>
 <p class="autor">social-media-skills</p>
@@ -490,7 +511,7 @@
 <div><dt>La pega</dt><dd>No puede prometer que vayas a crecer.</dd></div>
 </dl></div>
 </li>
-<li class="mod no">
+<li class="mod no" data-tipo="Skill">
 <div class="ficha">
 <h4><a href="https://github.com/social-media-skills/skills" rel="noopener noreferrer">Platform Specs and Validation</a></h4>
 <p class="autor">social-media-skills</p>
@@ -508,7 +529,7 @@
 <h3 id="g-conector">Conectores</h3>
 <p>Unen Claude con un servicio de fuera.</p>
 <ul>
-<li class="mod si">
+<li class="mod si" data-tipo="Conector">
 <div class="ficha">
 <h4><a href="https://context7.com" rel="noopener noreferrer">Context7</a></h4>
 <p class="autor">Upstash</p>
@@ -520,7 +541,7 @@
 <div><dt>La pega</dt><dd>Lo que preguntas sale hacia su servicio. El uso gratis tiene límite.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Conector">
 <div class="ficha">
 <h4><a href="https://elevenlabs.io" rel="noopener noreferrer">ElevenLabs</a></h4>
 <p class="autor">ElevenLabs</p>
@@ -532,7 +553,7 @@
 <div><dt>La pega</dt><dd>Gasta créditos. El plan gratis obliga a citarlos y no permite uso comercial, y a mí me cortaron el acceso gratuito a mitad del trabajo.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Conector">
 <div class="ficha">
 <h4>Claude Docs</h4>
 <p class="autor">Anthropic</p>
@@ -544,7 +565,7 @@
 <div><dt>La pega</dt><dd>Si trabajas solo, un archivo normal te vale.</dd></div>
 </dl></div>
 </li>
-<li class="mod no">
+<li class="mod no" data-tipo="Conector">
 <div class="ficha">
 <h4><a href="https://platform.claude.com/docs" rel="noopener noreferrer">Documentación de Claude Platform</a></h4>
 <p class="autor">Anthropic</p>
@@ -562,7 +583,7 @@
 <h3 id="g-agente">Agentes</h3>
 <p>Ayudantes con un papel fijo a los que Claude pasa trabajo.</p>
 <ul>
-<li class="mod si">
+<li class="mod si" data-tipo="Agente">
 <div class="ficha">
 <h4>Explore</h4>
 <p class="autor">Configuración propia</p>
@@ -574,7 +595,7 @@
 <div><dt>La pega</dt><dd>En tareas pequeñas tarda más que mirarlo directamente.</dd></div>
 </dl></div>
 </li>
-<li class="mod depende">
+<li class="mod depende" data-tipo="Agente">
 <div class="ficha">
 <h4>Programador</h4>
 <p class="autor">Configuración propia</p>
@@ -592,7 +613,7 @@
 <h3 id="g-programa">Programas</h3>
 <p>Van aparte de Claude, en el ordenador.</p>
 <ul>
-<li class="mod si">
+<li class="mod si" data-tipo="Programa">
 <div class="ficha">
 <h4><a href="https://huggingface.co/hexgrad/Kokoro-82M" rel="noopener noreferrer">Kokoro</a></h4>
 <p class="autor">hexgrad</p>
@@ -604,7 +625,7 @@
 <div><dt>La pega</dt><dd>En español suena más plana que ElevenLabs.</dd></div>
 </dl></div>
 </li>
-<li class="mod no">
+<li class="mod no" data-tipo="Programa">
 <div class="ficha">
 <h4><a href="https://github.com/OpenMontageInc/OpenMontage" rel="noopener noreferrer">OpenMontage</a></h4>
 <p class="autor">OpenMontageInc</p>
@@ -625,7 +646,17 @@
 <div class="ancho">
 <p>Hecho por <a href="https://github.com/oooo55589" rel="noopener noreferrer">oooo55589</a>. Sin cookies, sin anuncios y sin seguimiento.</p>
 <p>La letra es <a href="/rubik-licencia.txt">Rubik, con licencia libre</a>. Los nombres de las herramientas son de sus autores.</p>
+<p>Tu navegador recuerda si prefieres día o noche y si activas las animaciones; esos datos no salen de él.</p>
 </div>
 </footer>
+<aside class="barra" aria-label="Comparación" hidden>
+<p id="elegidas"></p>
+<button type="button" id="comparar">Comparar</button>
+<button type="button" id="vaciar">Vaciar</button>
+</aside>
+<dialog id="dialogo" aria-labelledby="dialogo-titulo">
+<div class="cabecera"><h2 id="dialogo-titulo">Comparar herramientas</h2><button type="button" id="cerrar">Cerrar</button></div>
+<div class="desliza"></div>
+</dialog>
 </body>
 </html>

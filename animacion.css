@@ -1,0 +1,46 @@
+/* Todo el movimiento. Solo se aplica si el sistema lo permite o si el visitante pulsa «Activar animaciones» (tema.js) */
+html { scroll-behavior: smooth; }
+/* Entrada: muros, tejado, puerta y ventanas, y por último el cartel. Unos 1,6 s en total */
+.calle li { --d: 0s; }
+.calle li:nth-child(2) { --d: .07s; }
+.calle li:nth-child(3) { --d: .14s; }
+.calle li:nth-child(4) { --d: .21s; }
+.calle li:nth-child(5) { --d: .28s; }
+.calle li:nth-child(6) { --d: .35s; }
+.calle li:nth-child(7) { --d: .42s; }
+.calle li:nth-child(n+8) { --d: .49s; }
+.solar .muro { animation: subir .45s cubic-bezier(.2, .8, .3, 1) var(--d) backwards; }
+.solar .tejado { animation: caer .45s ease-in calc(var(--d) + .35s) backwards; }
+.solar :is(.puerta, .cristal) { animation: aparecer .2s calc(var(--d) + .65s) backwards; }
+.calle .nombre { transform-origin: top; animation: colgar .35s calc(var(--d) + .75s) backwards; }
+@keyframes subir { from { transform: translateY(120px); } }
+@keyframes caer { from { transform: translateY(-80px); opacity: 0; } 60% { transform: none; opacity: 1; } 80% { transform: translateY(-7px); } }
+@keyframes aparecer { from { opacity: 0; } }
+@keyframes colgar { from { transform: translateY(-1.5rem) rotate(-9deg); opacity: 0; } 65% { transform: rotate(4deg); opacity: 1; } }
+
+.puerta { transition: transform .25s; }
+.vecino { transform: translateX(7px); transition: transform .3s .2s, opacity 0s .25s; }
+.hueco { transition: opacity 0s .25s; }
+.calle a:is(:hover, :focus-visible) .vecino { transform: none; transition: transform .3s .15s, opacity 0s; }
+.calle a:is(:hover, :focus-visible) .hueco { transition: none; }
+
+.proyecto:target h3::after { animation: subrayar 2.4s forwards; }
+@keyframes subrayar { from { transform: scaleX(0); } 25% { transform: none; } 80% { opacity: 1; } to { opacity: 0; } }
+
+/* Solo cuando se pulsa para cambiar la luz, no al cargar */
+.cambiando { transition: --cielo .8s, --fondo .8s, --fondo-2 .8s, --texto .8s, --hierba .8s, --arena .8s, --linea .8s, --borde .8s,
+  --pie .8s, --rotulo .8s, --cristal .8s, --marco .8s, --muro-0 .8s, --muro-1 .8s, --muro-2 .8s, --muro-3 .8s; }
+.cambiando .astros i { transition: transform .8s, opacity .8s; }
+
+.croqueta { animation: llover 1.5s var(--retraso) both; }
+@keyframes llover { from { opacity: 0; transform: translateY(-17rem); animation-timing-function: ease-in; } 15% { opacity: 1; } 60% { transform: none; animation-timing-function: ease-out; }
+  75% { transform: translateY(-1.6rem); animation-timing-function: ease-in; } 88% { transform: none; } 94% { transform: translateY(-.4rem); } to { transform: none; } }
+.copo { animation: nevar 2.6s linear var(--retraso) infinite both; }
+@keyframes nevar { from { opacity: 0; transform: none; } 12% { opacity: 1; } 50% { transform: translate(.8rem, -8.5rem); } to { transform: translateY(-17rem); opacity: 0; } }
+
+.sin-gravedad .solar { overflow: visible; }
+.sin-gravedad .casa { --sube: -3.5rem; --ladeo: 7deg; animation: flotar 4.9s ease-in-out; }
+.sin-gravedad li:nth-child(3n+2) .casa { --sube: -5rem; --ladeo: -9deg; animation-duration: 4.5s; }
+.sin-gravedad li:nth-child(3n) .casa { --sube: -2.5rem; --ladeo: 12deg; animation-duration: 4.7s; }
+@keyframes flotar { 35% { transform: translateY(var(--sube)) rotate(var(--ladeo)); } 65% { transform: translateY(calc(var(--sube) * 1.2)) rotate(calc(var(--ladeo) * -.6)); }
+  82% { transform: translateY(var(--sube)) rotate(var(--ladeo)); animation-timing-function: ease-in; } 92% { transform: none; } 96% { transform: translateY(-.5rem); } }
