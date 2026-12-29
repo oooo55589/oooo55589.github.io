@@ -91,7 +91,7 @@ h1 { margin-top: clamp(1.5rem, 5vw, 4rem); }
 .estrella:nth-of-type(7) { right: 2%; top: 4%; }
 .estrella:nth-of-type(8) { right: 15%; top: 68%; }
 .estrella:nth-of-type(9) { right: 42%; top: 58%; }
-.calle ul { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(10, 1fr); padding-inline: max(1rem, (100% - 80rem) / 2);
+.calle ul { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(11, 1fr); padding-inline: max(1rem, (100% - 80rem) / 2);
   background: linear-gradient(transparent 5rem, var(--hierba) 5rem 10.4rem, var(--arena) 10.4rem); }
 .calle a { display: block; height: 100%; text-align: center; text-decoration: none; padding-bottom: 1.5rem; }
 .solar { display: block; height: 10.4rem; overflow: hidden; }
@@ -189,7 +189,9 @@ footer :focus-visible { outline-color: var(--sol); }
 .perdido p { font-size: 1.2rem; margin-top: 1.25rem; }
 
 @media (max-width: 72rem) {
-  .calle ul { grid-template-columns: repeat(5, 1fr); background: none; padding-inline: 0; }
+  .calle ul { grid-template-columns: repeat(6, 1fr); background: none; padding-inline: 0; }
+  /* Con casas impares, la última ocupa dos solares para no dejar un hueco */
+  .calle li:last-child:nth-child(odd) { grid-column: span 2; }
   .calle a { background: linear-gradient(transparent 5rem, var(--hierba) 5rem 10.4rem, var(--arena) 10.4rem); }
 }
 @media (max-width: 48rem) {
